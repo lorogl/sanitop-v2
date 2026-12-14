@@ -1,5 +1,5 @@
 /* SANITOP · catálogo
-   Filtros por marca, categoria e nome sobre data/products.json. */
+   Filtros por marca, categoria e nome sobre products.json. */
 
 (() => {
   "use strict";
@@ -341,13 +341,13 @@
     if (title) title.textContent = "Catálogo fora do ar.";
     if (copy) {
       copy.textContent =
-        "Abra o site por um servidor local para que o catálogo seja lido de data/products.json e recarregue a página.";
+        "Abra o site por um servidor local para que o catálogo seja lido de products.json e recarregue a página.";
     }
   }
 
   async function load() {
     try {
-      const response = await fetch("data/products.json", { cache: "no-cache" });
+      const response = await fetch("products.json", { cache: "no-cache" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       if (!Array.isArray(data) || data.length === 0) throw new Error("Catálogo vazio");

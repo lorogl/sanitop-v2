@@ -1,5 +1,5 @@
 /* SANITOP · página de produto
-   Lê ?id=, monta a página a partir de data/products.json e cuida
+   Lê ?id=, monta a página a partir de products.json e cuida
    da quantidade, do acordeão e do feedback de sacola. */
 
 (() => {
@@ -341,7 +341,7 @@
 
   async function load() {
     try {
-      const response = await fetch("data/products.json", { cache: "no-cache" });
+      const response = await fetch("products.json", { cache: "no-cache" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       if (!Array.isArray(data) || data.length === 0) throw new Error("Catálogo vazio");

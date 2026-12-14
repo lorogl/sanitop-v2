@@ -7,7 +7,7 @@
     "volume": "5 L",
     "descricao": "Detergente versátil para a limpeza de carpetes, tapetes, estofados e superfícies laváveis. Rende bem e deixa um perfume agradável no ambiente.",
     "preco": 29.9,
-    "imagem": "assets/products/mekal-detergente-multiuso-5l.png",
+    "imagem": "mekal-detergente-multiuso-5l.png",
     "destaque": true
   },
   {
@@ -18,7 +18,7 @@
     "volume": "5 L",
     "descricao": "Desinfetante concentrado para higienizar pisos, banheiros e áreas comuns. Rende muito mais quando diluído conforme a indicação do rótulo.",
     "preco": 34.9,
-    "imagem": "assets/products/mekal-desinfetante-concentrado-dc-320-5l.png",
+    "imagem": "mekal-desinfetante-concentrado-dc-320-5l.png",
     "destaque": false
   },
   {
@@ -29,7 +29,7 @@
     "volume": "500 mL",
     "descricao": "Limpa vidros pronto para uso, remove marcas leves e sujeira do dia a dia de vidros, espelhos e superfícies lisas. Seca rápido e ajuda a evitar manchas.",
     "preco": 12.9,
-    "imagem": "assets/products/mekal-limpa-vidros.png",
+    "imagem": "mekal-limpa-vidros.png",
     "destaque": false
   },
   {
@@ -40,7 +40,7 @@
     "volume": "5 L",
     "descricao": "Detergente desengordurante com fragrância de pinho para dissolver gordura de pisos e superfícies laváveis. Indicado para limpezas mais pesadas de cozinhas e áreas de serviço.",
     "preco": 33.9,
-    "imagem": "assets/products/mekal-detergente-desengordurante-pine-5l.png",
+    "imagem": "mekal-detergente-desengordurante-pine-5l.png",
     "destaque": false
   },
   {
@@ -51,7 +51,7 @@
     "volume": "5 L",
     "descricao": "Limpador multiuso para pisos, azulejos e superfícies laváveis, com bom rendimento para a rotina de limpeza. Prático de usar e de enxaguar.",
     "preco": 27.9,
-    "imagem": "assets/products/mekal-limpador-uso-geral-oxy-plus-5l.png",
+    "imagem": "mekal-limpador-uso-geral-oxy-plus-5l.png",
     "destaque": true
   },
   {
@@ -62,7 +62,7 @@
     "volume": "1 L",
     "descricao": "Perfuma e renova o ar de banheiros, recepções e áreas comuns. Uma opção prática para manter o ambiente agradável entre uma limpeza e outra.",
     "preco": 16.9,
-    "imagem": "assets/products/mekal-odorizador-a-320.png",
+    "imagem": "mekal-odorizador-a-320.png",
     "destaque": false
   },
   {
@@ -73,7 +73,7 @@
     "volume": "1 L",
     "descricao": "Detergente desengraxante com aroma de pinho, pensado para remover gordura de pisos e superfícies. Pode ser diluído conforme a necessidade da limpeza.",
     "preco": 24.9,
-    "imagem": "assets/products/spartan-yellow-pine-detergente-desengraxante-1l.jpg",
+    "imagem": "spartan-yellow-pine-detergente-desengraxante-1l.jpg",
     "destaque": true
   },
   {
@@ -84,7 +84,7 @@
     "volume": "5 L",
     "descricao": "Detergente desinfetante indicado para ambientes hospitalares e áreas que exigem higiene reforçada. Limpa e desinfeta em uma única aplicação.",
     "preco": 54.9,
-    "imagem": "assets/products/spartan-peroxy-4d-desinfetante-hospitalar-5l.jpg",
+    "imagem": "spartan-peroxy-4d-desinfetante-hospitalar-5l.jpg",
     "destaque": true
   },
   {
@@ -95,7 +95,7 @@
     "volume": "5 L",
     "descricao": "Limpador desenvolvido para extração em carpetes e estofados, ajudando a remover sujeira e manchas comuns. Ideal para limpeza profunda profissional.",
     "preco": 62.9,
-    "imagem": "assets/products/spartan-xtraction-ii-limpador-estofados-5l.jpg",
+    "imagem": "spartan-xtraction-ii-limpador-estofados-5l.jpg",
     "destaque": false
   },
   {
@@ -106,7 +106,7 @@
     "volume": "300 mL",
     "descricao": "Limpador pronto para uso em pequenas áreas, com formulação solvente para sujeiras difíceis. Prático para a manutenção rápida do dia a dia.",
     "preco": 18.9,
-    "imagem": "assets/products/spartan-solvfresh-300ml.png",
+    "imagem": "spartan-solvfresh-300ml.png",
     "destaque": false
   },
   {
@@ -117,7 +117,7 @@
     "volume": "5 L",
     "descricao": "Limpador de base peroxigenada para remover sujeiras e manchas de superfícies laváveis. Uma alternativa eficiente para limpezas profundas.",
     "preco": 48.9,
-    "imagem": "assets/products/spartan-clean-by-peroxy-5l.png",
+    "imagem": "spartan-clean-by-peroxy-5l.png",
     "destaque": false
   },
   {
@@ -128,7 +128,7 @@
     "volume": "5 L",
     "descricao": "Detergente alvejante para lavagem e clareamento de tecidos, ajudando a remover manchas e odores. Pensado para lavanderias e limpeza têxtil profissional.",
     "preco": 39.9,
-    "imagem": "assets/products/spartan-oxylavfresh-detergente-alvejante-5l.png",
+    "imagem": "spartan-oxylavfresh-detergente-alvejante-5l.png",
     "destaque": false
   }
 ]
