@@ -1,0 +1,134 @@
+[
+  {
+    "id": "mekal-detergente-multiuso-5l",
+    "nome": "Detergente Multiuso Mekal",
+    "marca": "Mekal",
+    "categoria": "Detergente",
+    "volume": "5 L",
+    "descricao": "Detergente versátil para a limpeza de carpetes, tapetes, estofados e superfícies laváveis. Rende bem e deixa um perfume agradável no ambiente.",
+    "preco": 29.9,
+    "imagem": "assets/products/mekal-detergente-multiuso-5l.png",
+    "destaque": true
+  },
+  {
+    "id": "mekal-desinfetante-concentrado-dc-320-5l",
+    "nome": "Desinfetante Concentrado Mekal DC-320",
+    "marca": "Mekal",
+    "categoria": "Desinfetante",
+    "volume": "5 L",
+    "descricao": "Desinfetante concentrado para higienizar pisos, banheiros e áreas comuns. Rende muito mais quando diluído conforme a indicação do rótulo.",
+    "preco": 34.9,
+    "imagem": "assets/products/mekal-desinfetante-concentrado-dc-320-5l.png",
+    "destaque": false
+  },
+  {
+    "id": "mekal-limpa-vidros-500ml",
+    "nome": "Limpa Vidros Mekal",
+    "marca": "Mekal",
+    "categoria": "Limpador",
+    "volume": "500 mL",
+    "descricao": "Limpa vidros pronto para uso, remove marcas leves e sujeira do dia a dia de vidros, espelhos e superfícies lisas. Seca rápido e ajuda a evitar manchas.",
+    "preco": 12.9,
+    "imagem": "assets/products/mekal-limpa-vidros.png",
+    "destaque": false
+  },
+  {
+    "id": "mekal-detergente-desengordurante-pine-5l",
+    "nome": "Detergente Desengordurante Mekal Pine",
+    "marca": "Mekal",
+    "categoria": "Detergente",
+    "volume": "5 L",
+    "descricao": "Detergente desengordurante com fragrância de pinho para dissolver gordura de pisos e superfícies laváveis. Indicado para limpezas mais pesadas de cozinhas e áreas de serviço.",
+    "preco": 33.9,
+    "imagem": "assets/products/mekal-detergente-desengordurante-pine-5l.png",
+    "destaque": false
+  },
+  {
+    "id": "mekal-limpador-uso-geral-oxy-plus-5l",
+    "nome": "Limpador de Uso Geral Mekal Oxy Plus",
+    "marca": "Mekal",
+    "categoria": "Multiuso",
+    "volume": "5 L",
+    "descricao": "Limpador multiuso para pisos, azulejos e superfícies laváveis, com bom rendimento para a rotina de limpeza. Prático de usar e de enxaguar.",
+    "preco": 27.9,
+    "imagem": "assets/products/mekal-limpador-uso-geral-oxy-plus-5l.png",
+    "destaque": true
+  },
+  {
+    "id": "mekal-odorizador-a-320-1l",
+    "nome": "Odorizador de Ambientes Mekal A-320",
+    "marca": "Mekal",
+    "categoria": "Odorizador",
+    "volume": "1 L",
+    "descricao": "Perfuma e renova o ar de banheiros, recepções e áreas comuns. Uma opção prática para manter o ambiente agradável entre uma limpeza e outra.",
+    "preco": 16.9,
+    "imagem": "assets/products/mekal-odorizador-a-320.png",
+    "destaque": false
+  },
+  {
+    "id": "spartan-yellow-pine-1l",
+    "nome": "Yellow Pine Detergente Desengraxante Spartan",
+    "marca": "Spartan",
+    "categoria": "Detergente",
+    "volume": "1 L",
+    "descricao": "Detergente desengraxante com aroma de pinho, pensado para remover gordura de pisos e superfícies. Pode ser diluído conforme a necessidade da limpeza.",
+    "preco": 24.9,
+    "imagem": "assets/products/spartan-yellow-pine-detergente-desengraxante-1l.jpg",
+    "destaque": true
+  },
+  {
+    "id": "spartan-peroxy-4d-5l",
+    "nome": "Peroxy 4D Detergente Desinfetante Hospitalar Spartan",
+    "marca": "Spartan",
+    "categoria": "Desinfetante",
+    "volume": "5 L",
+    "descricao": "Detergente desinfetante indicado para ambientes hospitalares e áreas que exigem higiene reforçada. Limpa e desinfeta em uma única aplicação.",
+    "preco": 54.9,
+    "imagem": "assets/products/spartan-peroxy-4d-desinfetante-hospitalar-5l.jpg",
+    "destaque": true
+  },
+  {
+    "id": "spartan-xtraction-ii-5l",
+    "nome": "Xtraction II Limpador de Carpete e Estofados Spartan",
+    "marca": "Spartan",
+    "categoria": "Limpador",
+    "volume": "5 L",
+    "descricao": "Limpador desenvolvido para extração em carpetes e estofados, ajudando a remover sujeira e manchas comuns. Ideal para limpeza profunda profissional.",
+    "preco": 62.9,
+    "imagem": "assets/products/spartan-xtraction-ii-limpador-estofados-5l.jpg",
+    "destaque": false
+  },
+  {
+    "id": "spartan-solvfresh-300ml",
+    "nome": "SolvFresh Limpador Multiuso Spartan",
+    "marca": "Spartan",
+    "categoria": "Multiuso",
+    "volume": "300 mL",
+    "descricao": "Limpador pronto para uso em pequenas áreas, com formulação solvente para sujeiras difíceis. Prático para a manutenção rápida do dia a dia.",
+    "preco": 18.9,
+    "imagem": "assets/products/spartan-solvfresh-300ml.png",
+    "destaque": false
+  },
+  {
+    "id": "spartan-clean-by-peroxy-5l",
+    "nome": "Clean by Peroxy Limpador Peroxigenado Spartan",
+    "marca": "Spartan",
+    "categoria": "Limpador",
+    "volume": "5 L",
+    "descricao": "Limpador de base peroxigenada para remover sujeiras e manchas de superfícies laváveis. Uma alternativa eficiente para limpezas profundas.",
+    "preco": 48.9,
+    "imagem": "assets/products/spartan-clean-by-peroxy-5l.png",
+    "destaque": false
+  },
+  {
+    "id": "spartan-oxylavfresh-5l",
+    "nome": "OxylavFresh Detergente Alvejante Spartan",
+    "marca": "Spartan",
+    "categoria": "Alvejante",
+    "volume": "5 L",
+    "descricao": "Detergente alvejante para lavagem e clareamento de tecidos, ajudando a remover manchas e odores. Pensado para lavanderias e limpeza têxtil profissional.",
+    "preco": 39.9,
+    "imagem": "assets/products/spartan-oxylavfresh-detergente-alvejante-5l.png",
+    "destaque": false
+  }
+]

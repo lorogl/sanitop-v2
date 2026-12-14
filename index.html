@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SANITOP · Ordem que se vê, frescor que se sente</title>
+    <meta
+      name="description"
+      content="SANITOP é revenda Spartan e Mekal em Belo Horizonte: detergentes, desinfetantes e cuidado profissional para a casa e para o trabalho."
+    />
+    <meta name="theme-color" content="#f3f1e9" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d2b25'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23a9dfc9'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Hanken+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/home.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <script src="js/home.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="nav" data-nav>
+      <div class="nav__inner">
+        <a class="brand" href="#inicio" aria-label="SANITOP, início">
+          SANITOP<span class="brand__dot" aria-hidden="true">.</span>
+        </a>
+
+        <nav class="nav__links" aria-label="Principal">
+          <a href="#marcas">A loja</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <a class="nav__cta" href="mailto:oi@sanitop.com.br">
+          Fale com a loja
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M4 12 12 4M6 4h6v6" />
+          </svg>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+          aria-label="Abrir menu"
+          data-menu-toggle
+        >
+          <span class="nav__toggle-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="menu" id="menu-mobile" data-menu>
+        <nav class="menu__nav" aria-label="Menu móvel">
+          <a href="#marcas">A loja</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <a class="btn menu__cta" href="mailto:oi@sanitop.com.br">
+          Fale com a loja
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M4 12 12 4M6 4h6v6" />
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <!-- HERO -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__grid">
+          <div class="hero__top">
+            <h1 class="hero__title" id="hero-title">
+              <span class="mask"><span>Ordem que se vê,</span></span>
+              <span class="mask"><span>frescor que se sente.</span></span>
+            </h1>
+
+            <div class="hero__aside reveal" style="--d: 0.5s">
+              <p>
+                Detergentes, desinfetantes e cuidado profissional para a casa e para o
+                trabalho. Spartan e Mekal, escolhidos um a um.
+              </p>
+              <a class="btn" href="#destaques">
+                Conhecer os produtos
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="M2 8h11M9 4l4 4-4 4" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__stage">
+            <div class="hero__disc" aria-hidden="true"></div>
+
+            <div class="hero__bottle" data-bottle>
+              <svg
+                class="bottle"
+                viewBox="0 -64 511.844 575.844"
+                overflow="visible"
+                role="img"
+                aria-labelledby="bottle-title"
+                aria-describedby="bottle-desc"
+                focusable="false"
+              >
+                <title id="bottle-title">Borrifador SANITOP</title>
+                <desc id="bottle-desc">
+                  Ilustração de um borrifador de limpeza com a cabeça sendo desenroscada do
+                  frasco.
+                </desc>
+
+                <g id="gatilho">
+                  <path
+                    fill="#0d2b25"
+                    d="M321.449,147.369l-27.773-40.706l-17.619,12.012l27.772,40.714c3.312,4.866,9.95,6.115,14.823,2.796 C323.51,158.873,324.76,152.234,321.449,147.369z"
+                  />
+                </g>
+
+                <g id="cabeca">
+                  <path
+                    fill="#e6ede6"
+                    d="M389.208,102.383V56.881C371.637,35.935,309.78,0,250.596,0c-55.452,0-95.971,50.117-95.971,106.663 h42.643v85.286h85.318v-66.815L389.208,102.383z"
+                  />
+                  <path
+                    fill="#8fd0b9"
+                    d="M346.566,26.039v85.442l42.643-9.099V56.881C381.758,48.001,366.358,36.427,346.566,26.039z"
+                  />
+                </g>
+
+                <g id="frasco">
+                  <path
+                    fill="#f0f3ec"
+                    d="M294.816,188.091c-6.732-9.606-21.838-17.471-33.568-17.471h-42.643 c-11.731,0-26.836,7.864-33.553,17.471l-50.188,71.697c-6.732,9.606-12.23,27.062-12.23,38.793v191.926 c0,11.747,9.591,21.337,21.321,21.337h191.941c11.73,0,21.321-9.59,21.321-21.337V298.581c0-11.731-5.498-29.187-12.23-38.793 L294.816,188.091z"
+                  />
+                  <path
+                    fill="#a9dfc9"
+                    d="M122.635,490.507c0,11.747,9.591,21.337,21.321,21.337h191.941c11.73,0,21.321-9.59,21.321-21.337 V373.231H122.635V490.507z"
+                  />
+                  <path
+                    fill="#0d2b25"
+                    d="M194.222,426.542h-71.587v21.321h71.587c5.889,0,10.653-4.779,10.653-10.652 C204.875,431.307,200.11,426.542,194.222,426.542z"
+                  />
+                  <path
+                    fill="#0d2b25"
+                    d="M194.222,373.231h-71.587v21.321h71.587c5.889,0,10.653-4.78,10.653-10.669 S200.11,373.231,194.222,373.231z"
+                  />
+                  <path
+                    fill="#0d2b25"
+                    d="M207.937,330.571c0-5.889-4.779-10.669-10.669-10.669h-74.633v21.338h74.633 C203.157,341.24,207.937,336.46,207.937,330.571z"
+                  />
+                </g>
+
+                <g aria-hidden="true">
+                  <text
+                    x="240"
+                    y="285"
+                    text-anchor="middle"
+                    font-family="'Hanken Grotesk', sans-serif"
+                    font-size="20"
+                    font-weight="600"
+                    letter-spacing="3.5"
+                    fill="#0d2b25"
+                  >
+                    SANITOP
+                  </text>
+                  <line x1="202" y1="298" x2="278" y2="298" stroke="#2f7a68" stroke-width="1.2" />
+                  <text
+                    x="240"
+                    y="313"
+                    text-anchor="middle"
+                    font-family="'Hanken Grotesk', sans-serif"
+                    font-size="8"
+                    letter-spacing="2.4"
+                    fill="#5b6f67"
+                  >
+                    LIMPEZA PROFISSIONAL
+                  </text>
+                </g>
+              </svg>
+
+              <div class="hero__bubbles" data-bubbles aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <div class="hero__foot reveal" style="--d: 0.75s">
+            <div class="hero__cue" aria-hidden="true">
+              <span class="cue__arrow"></span>
+              <span class="cue__label">
+                <span>role para abrir</span>
+                <span>pulverize</span>
+              </span>
+            </div>
+
+            <div class="hero__meta">
+              <span>Revenda Spartan &amp; Mekal</span>
+              <span>Belo Horizonte · MG</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- A CASA -->
+      <section class="house" id="marcas" aria-labelledby="marcas-title">
+        <div class="container house__grid">
+          <div class="house__lead">
+            <h2 class="house__statement" id="marcas-title">
+              Limpeza séria,<br /><em>sem excesso.</em>
+            </h2>
+
+            <p>
+              Somos revenda Spartan e Mekal. Duas casas que fazem o essencial bem:
+              fórmulas que rendem, frascos honestos e resultado que aparece. Você escolhe
+              o que precisa; a gente mantém a ordem na prateleira.
+            </p>
+
+            <ul class="house__tags" aria-label="Áreas de limpeza">
+              <li>Pisos</li>
+              <li>Banheiros</li>
+              <li>Cozinhas</li>
+              <li>Estofados</li>
+              <li>Áreas comuns</li>
+            </ul>
+
+            <div class="house__brands">
+              <article class="brand-row">
+                <h3>Spartan</h3>
+                <span>Linha profissional</span>
+                <p>
+                  Concentrados de alto rendimento para rotinas que pedem mais do que um
+                  pano úmido. Desinfecção, extração e desengraxe com critério.
+                </p>
+              </article>
+
+              <article class="brand-row">
+                <h3>Mekal</h3>
+                <span>Linha do dia a dia</span>
+                <p>
+                  Práticos e confiáveis para a casa e o trabalho. O dia a dia resolvido
+                  sem complicar a prateleira nem o bolso.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <figure class="house__figure">
+            <img
+              src="assets/lifestyle/borrifando-superficie.jpg"
+              alt="Pessoa borrifando produto de limpeza sobre azulejos claros"
+              width="1920"
+              height="2880"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>O gesto certo, na medida.</span>
+              <span>BH · MG</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- FAIXA DE MARCAS -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" aria-hidden="true">
+          <div class="marquee__group">
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+          </div>
+          <div class="marquee__group">
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word">SPARTAN</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+            <span class="marquee__word marquee__word--outline">MEKAL</span>
+            <svg class="marquee__sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" /></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- MANIFESTO -->
+      <section class="manifesto" aria-labelledby="manifesto-title">
+        <div class="container manifesto__inner">
+          <h2 class="visually-hidden" id="manifesto-title">Manifesto SANITOP</h2>
+          <p class="manifesto__line" data-split>Limpeza não é esconder a sujeira.</p>
+          <p class="manifesto__line manifesto__line--indent" data-split>É devolver ao ambiente <em>o direito de respirar.</em></p>
+          <div class="manifesto__foot">
+            <span class="manifesto__sig">SANITOP · Savassi, BH</span>
+            <p class="manifesto__aside" data-split>Menos frasco, mais gesto. <em>Rotina que rende.</em></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DESTAQUES -->
+      <section class="products" id="destaques" aria-labelledby="destaques-title">
+        <div class="container">
+          <header class="section-head">
+            <h2 id="destaques-title">Na prateleira, o que importa.</h2>
+            <div class="section-head__aside">
+              <p>
+                Quatro escolhas que resolvem a maior parte da casa. Volume, preço e
+                procedência à vista — sem letra miúda.
+              </p>
+              <a class="link-arrow" href="catalogo.html">
+                Ver catálogo completo
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12 12 4M6 4h6v6" /></svg>
+              </a>
+            </div>
+          </header>
+
+          <ul class="products__rail">
+            <li class="product" data-reveal>
+              <a class="product__link" href="produto.html?id=mekal-detergente-multiuso-5l">
+                <figure class="product__media">
+                  <span class="product__tag">Mekal</span>
+                  <img
+                    src="assets/products/mekal-detergente-multiuso-5l.png"
+                    alt="Frasco do Detergente Multiuso Mekal, 5 litros"
+                    width="669"
+                    height="1024"
+                    loading="lazy"
+                  />
+                  <span class="product__arrow" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12 12 4M6 4h6v6" /></svg>
+                  </span>
+                </figure>
+                <div class="product__info">
+                  <p class="product__meta"><span>Detergente · 5 L</span><span class="product__price">R$ 29,90</span></p>
+                  <h3>Detergente Multiuso Mekal</h3>
+                </div>
+              </a>
+            </li>
+
+            <li class="product" data-reveal>
+              <a class="product__link" href="produto.html?id=mekal-limpador-uso-geral-oxy-plus-5l">
+                <figure class="product__media">
+                  <span class="product__tag">Mekal</span>
+                  <img
+                    src="assets/products/mekal-limpador-uso-geral-oxy-plus-5l.png"
+                    alt="Frasco do Limpador de Uso Geral Mekal Oxy Plus, 5 litros"
+                    width="680"
+                    height="1024"
+                    loading="lazy"
+                  />
+                  <span class="product__arrow" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12 12 4M6 4h6v6" /></svg>
+                  </span>
+                </figure>
+                <div class="product__info">
+                  <p class="product__meta"><span>Multiuso · 5 L</span><span class="product__price">R$ 27,90</span></p>
+                  <h3>Limpador Oxy Plus Mekal</h3>
+                </div>
+              </a>
+            </li>
+
+            <li class="product" data-reveal>
+              <a class="product__link" href="produto.html?id=spartan-yellow-pine-1l">
+                <figure class="product__media">
+                  <span class="product__tag">Spartan</span>
+                  <img
+                    src="assets/products/spartan-yellow-pine-detergente-desengraxante-1l.jpg"
+                    alt="Galão do Detergente Desengraxante Yellow Pine Spartan, 1 litro"
+                    width="1000"
+                    height="1001"
+                    loading="lazy"
+                  />
+                  <span class="product__arrow" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12 12 4M6 4h6v6" /></svg>
+                  </span>
+                </figure>
+                <div class="product__info">
+                  <p class="product__meta"><span>Detergente · 1 L</span><span class="product__price">R$ 24,90</span></p>
+                  <h3>Yellow Pine Spartan</h3>
+                </div>
+              </a>
+            </li>
+
+            <li class="product" data-reveal>
+              <a class="product__link" href="produto.html?id=spartan-peroxy-4d-5l">
+                <figure class="product__media">
+                  <span class="product__tag">Spartan</span>
+                  <img
+                    src="assets/products/spartan-peroxy-4d-desinfetante-hospitalar-5l.jpg"
+                    alt="Galão do Desinfetante Hospitalar Peroxy 4D Spartan, 5 litros"
+                    width="1200"
+                    height="1200"
+                    loading="lazy"
+                  />
+                  <span class="product__arrow" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12 12 4M6 4h6v6" /></svg>
+                  </span>
+                </figure>
+                <div class="product__info">
+                  <p class="product__meta"><span>Desinfetante · 5 L</span><span class="product__price">R$ 54,90</span></p>
+                  <h3>Peroxy 4D Spartan</h3>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- AMBIENTES -->
+      <section class="env" id="ambientes" aria-labelledby="ambientes-title">
+        <div class="container">
+          <header class="section-head">
+            <h2 id="ambientes-title">Onde a rotina acontece.</h2>
+            <div class="section-head__aside">
+              <p>
+                Banheiro, cozinha, espelho. Cada canto pede um gesto diferente — e a
+                gente separou o que funciona em cada um.
+              </p>
+            </div>
+          </header>
+
+          <div class="env__list">
+            <article class="env-row">
+              <figure class="env-row__media">
+                <div class="env-row__frame">
+                  <img
+                    data-parallax
+                    src="assets/lifestyle/banheiro-limpo.jpg"
+                    alt="Banheiro claro com box de vidro e azulejos neutros"
+                    width="1920"
+                    height="1281"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption data-reveal>
+                  <span>Banheiro · vidro &amp; louça</span>
+                  <span>BH</span>
+                </figcaption>
+              </figure>
+              <div class="env-row__body">
+                <h3>Banheiro</h3>
+                <p>
+                  Vapor, resíduo de sabonete e aquele vidro que nunca fica limpo. Um
+                  desinfetante certo e um pano de microfibra resolvem a maior parte.
+                </p>
+                <ul class="env-row__tags">
+                  <li>Desinfetante</li>
+                  <li>Limpa vidros</li>
+                  <li>Odorizador</li>
+                </ul>
+                <a class="link-arrow" href="catalogo.html">
+                  Ver produtos
+                  <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="env-row">
+              <figure class="env-row__media">
+                <div class="env-row__frame">
+                  <img
+                    data-parallax
+                    src="assets/lifestyle/cozinha-limpa.jpg"
+                    alt="Cozinha limpa com bancada de inox e armários claros"
+                    width="1920"
+                    height="1280"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption data-reveal>
+                  <span>Cozinha · gordura &amp; inox</span>
+                  <span>BH</span>
+                </figcaption>
+              </figure>
+              <div class="env-row__body">
+                <h3>Cozinha</h3>
+                <p>
+                  Gordura de fogão não sai com pano seco. Desengordurante na bancada,
+                  detergente no piso e um pano limpo para fechar o serviço.
+                </p>
+                <ul class="env-row__tags">
+                  <li>Desengordurante</li>
+                  <li>Detergente</li>
+                  <li>Multiuso</li>
+                </ul>
+                <a class="link-arrow" href="catalogo.html">
+                  Ver produtos
+                  <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="env-row">
+              <figure class="env-row__media">
+                <div class="env-row__frame">
+                  <img
+                    data-parallax
+                    src="assets/lifestyle/limpando-espelho.jpg"
+                    alt="Pessoa limpando um espelho com pano"
+                    width="1920"
+                    height="1280"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="env-row__inset" aria-hidden="true">
+                  <img
+                    src="assets/lifestyle/espuma-agua.jpg"
+                    alt=""
+                    width="1920"
+                    height="1280"
+                    loading="lazy"
+                  />
+                </div>
+                <figcaption data-reveal>
+                  <span>Espelho · brilho sem mancha</span>
+                  <span>BH</span>
+                </figcaption>
+              </figure>
+              <div class="env-row__body">
+                <h3>Espelho</h3>
+                <p>
+                  Pouco produto e pano seco: o brilho vem do gesto, não da quantidade.
+                  O limpa vidros entra só onde a mancha insiste.
+                </p>
+                <ul class="env-row__tags">
+                  <li>Limpa vidros</li>
+                  <li>Microfibra</li>
+                  <li>Água</li>
+                </ul>
+                <a class="link-arrow" href="catalogo.html">
+                  Ver produtos
+                  <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- NÚMEROS -->
+      <section class="stats" aria-labelledby="stats-title">
+        <div class="container stats__grid">
+          <div class="stats__intro">
+            <h2 id="stats-title">Pouco, mas certo.</h2>
+            <p>
+              Catálogo curto de propósito: cada item tem um motivo para estar na
+              prateleira.
+            </p>
+          </div>
+
+          <dl class="stats__list">
+            <div class="stat" data-reveal>
+              <dt>linhas no catálogo</dt>
+              <dd><span data-count="12">12</span></dd>
+            </div>
+            <div class="stat" data-reveal>
+              <dt>marcas parceiras</dt>
+              <dd><span data-count="2">2</span></dd>
+            </div>
+            <div class="stat" data-reveal>
+              <dt>linha profissional</dt>
+              <dd><span data-count="100" data-suffix="%">100%</span></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- RITUAL -->
+      <section class="ritual" id="ritual" aria-labelledby="ritual-title">
+        <div class="container">
+          <header class="section-head">
+            <h2 id="ritual-title">Da escolha ao brilho.</h2>
+            <div class="section-head__aside">
+              <p>
+                Sem mistério e sem fila: a gente ajuda a montar a lista, combina a
+                entrega e você faz o gesto.
+              </p>
+            </div>
+          </header>
+
+          <ol class="ritual__stack">
+            <li class="ritual__card" data-reveal>
+              <span class="ritual__step">Passo 01</span>
+              <div class="ritual__body">
+                <h3>Escolha</h3>
+                <p>
+                  Veja o catálogo, compare volumes e tire dúvidas no WhatsApp. Se a
+                  lista estiver confusa, a gente organiza com você.
+                </p>
+              </div>
+              <a class="link-arrow" href="catalogo.html">
+                Abrir catálogo
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+              </a>
+            </li>
+
+            <li class="ritual__card ritual__card--mint" data-reveal>
+              <span class="ritual__step">Passo 02</span>
+              <div class="ritual__body">
+                <h3>Receba</h3>
+                <p>
+                  Retirada na Savassi ou entrega combinada em BH e região. Você
+                  escolhe o horário; a ordem não se perde no caminho.
+                </p>
+              </div>
+              <a class="link-arrow" href="https://wa.me/5531999000108">
+                Combinar entrega
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+              </a>
+            </li>
+
+            <li class="ritual__card ritual__card--ink" data-reveal>
+              <span class="ritual__step">Passo 03</span>
+              <div class="ritual__body">
+                <h3>Limpe</h3>
+                <p>
+                  Dilua conforme o rótulo, deixe o produto trabalhar e passe o pano.
+                  Menos esforço, mais resultado visível.
+                </p>
+              </div>
+              <a class="link-arrow" href="#ambientes">
+                Ver ambientes
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- CTA + NEWSLETTER -->
+      <section class="cta" id="newsletter" aria-labelledby="cta-title">
+        <div class="container cta__grid">
+          <div class="cta__lead">
+            <h2 id="cta-title">Mantenha a ordem em casa.</h2>
+            <p>
+              Novidades, reposições e um ou outro conselho de limpeza. Direto da
+              prateleira, sem excesso.
+            </p>
+            <a class="link-arrow" href="catalogo.html">
+              Explorar o catálogo
+              <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+            </a>
+          </div>
+
+          <form class="news" data-news novalidate>
+            <label class="news__label" for="news-email">Seu e-mail</label>
+            <div class="news__field">
+              <input
+                class="news__input"
+                id="news-email"
+                name="email"
+                type="email"
+                inputmode="email"
+                autocomplete="email"
+                placeholder="voce@exemplo.com"
+                required
+                aria-describedby="news-note"
+              />
+              <button class="btn" type="submit">
+                Quero receber
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+              </button>
+            </div>
+            <p class="news__note" id="news-note">
+              Uma mensagem por mês, no máximo. Cancele quando quiser respondendo
+              “sair”.
+            </p>
+            <p class="news__status" role="status" aria-live="polite" data-news-status></p>
+            <p class="news__wa">
+              Prefere conversar?
+              <a href="https://wa.me/5531999000108">WhatsApp · (31) 99900-0108</a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contato">
+      <div class="container">
+        <div class="footer__top">
+          <div>
+            <p class="footer__mark">SANITOP<span>.</span></p>
+            <p class="footer__tagline">
+              Ordem que se vê, frescor que se sente. Limpeza profissional para a casa e
+              para o trabalho, em Belo Horizonte.
+            </p>
+          </div>
+
+          <div class="footer__cols">
+            <div class="footer__col">
+              <h2>Loja</h2>
+              <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#marcas">A loja</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="produto.html">Produto</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#inicio">Voltar ao topo</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h2>Atendimento</h2>
+              <ul>
+                <li><a href="https://wa.me/5531999000108">WhatsApp · (31) 99900-0108</a></li>
+                <li><a href="tel:+553133330108">Telefone · (31) 3333-0108</a></li>
+                <li><a href="mailto:oi@sanitop.com.br">oi@sanitop.com.br</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h2>Visite</h2>
+              <address>
+                Rua das Águas Claras, 128<br />
+                Savassi · Belo Horizonte · MG
+              </address>
+              <p class="footer__hours">
+                Seg a sex, 8h às 18h<br />
+                Sábado, 8h às 12h
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__base">
+          <span>© 2026 SANITOP</span>
+          <span>Revenda Spartan &amp; Mekal</span>
+          <span>Feito com ordem em Belo Horizonte</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

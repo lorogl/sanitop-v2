@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Catálogo · SANITOP</title>
+    <meta
+      name="description"
+      content="Catálogo SANITOP: detergentes, desinfetantes, limpadores e multiuso das marcas Spartan e Mekal, com preços em reais."
+    />
+    <meta name="theme-color" content="#f3f1e9" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d2b25'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23a9dfc9'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Hanken+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/catalog.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+  </head>
+
+  <body id="topo">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="nav" data-nav>
+      <div class="nav__inner">
+        <a class="brand" href="index.html" aria-label="SANITOP, início">
+          SANITOP<span class="brand__dot" aria-hidden="true">.</span>
+        </a>
+
+        <nav class="nav__links" aria-label="Principal">
+          <a href="index.html#marcas">A loja</a>
+          <a href="catalogo.html" aria-current="page">Catálogo</a>
+          <a href="index.html#contato">Contato</a>
+        </nav>
+
+        <a class="nav__cta" href="mailto:oi@sanitop.com.br">
+          Fale com a loja
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M4 12 12 4M6 4h6v6" />
+          </svg>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-mobile"
+          aria-label="Abrir menu"
+          data-menu-toggle
+        >
+          <span class="nav__toggle-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="menu" id="menu-mobile" data-menu>
+        <nav class="menu__nav" aria-label="Menu móvel">
+          <a href="index.html#marcas">A loja</a>
+          <a href="catalogo.html" aria-current="page">Catálogo</a>
+          <a href="index.html#contato">Contato</a>
+        </nav>
+        <a class="btn menu__cta" href="mailto:oi@sanitop.com.br">
+          Fale com a loja
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M4 12 12 4M6 4h6v6" />
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="catalog-hero" aria-labelledby="catalog-title">
+        <div class="container">
+          <div class="catalog-hero__head">
+            <h1 class="catalog-hero__title" id="catalog-title">
+              A prateleira,<br /><em>em ordem.</em>
+            </h1>
+
+            <div class="catalog-hero__aside">
+              <p>
+                Tudo o que está na loja, Spartan e Mekal, escolhido um a um. Filtre por
+                marca, categoria ou nome e veja o preço sem rodeio.
+              </p>
+            </div>
+          </div>
+
+          <div class="catalog-hero__meta">
+            <span>Spartan &amp; Mekal</span>
+            <span>Belo Horizonte · MG</span>
+            <span>Preços em R$</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog" aria-labelledby="catalog-list-title">
+        <div class="container">
+          <h2 class="visually-hidden" id="catalog-list-title">Filtrar e ver produtos</h2>
+
+          <div class="catalog-toolbar">
+            <div class="filter-group" role="group" aria-label="Filtrar por marca">
+              <button type="button" class="chip" data-brand="all" aria-pressed="true">Todas</button>
+              <button type="button" class="chip" data-brand="Spartan" aria-pressed="false">Spartan</button>
+              <button type="button" class="chip" data-brand="Mekal" aria-pressed="false">Mekal</button>
+            </div>
+
+            <div
+              class="filter-group filter-group--categories"
+              id="category-filters"
+              role="group"
+              aria-label="Filtrar por categoria"
+            >
+              <!-- chips de categoria entram via js/catalog.js -->
+            </div>
+
+            <div class="catalog-search">
+              <svg
+                class="catalog-search__icon"
+                viewBox="0 0 16 16"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+              >
+                <circle cx="7" cy="7" r="4.5" />
+                <path d="m10.5 10.5 3 3" />
+              </svg>
+              <label class="visually-hidden" for="catalog-q">Buscar por nome</label>
+              <input
+                id="catalog-q"
+                type="search"
+                name="q"
+                placeholder="Buscar por nome"
+                autocomplete="off"
+                spellcheck="false"
+              />
+              <button
+                type="button"
+                class="catalog-search__clear"
+                id="search-clear"
+                aria-label="Limpar busca"
+                hidden
+              >
+                <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <path d="m4.5 4.5 7 7M11.5 4.5l-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="catalog-status">
+            <p id="result-count" aria-live="polite" aria-atomic="true">Carregando produtos…</p>
+            <button type="button" class="catalog-reset" id="reset-filters" data-reset hidden>
+              Limpar filtros
+            </button>
+          </div>
+
+          <div class="product-grid" id="product-grid" aria-busy="true"></div>
+
+          <div class="catalog-empty" id="empty-state" hidden>
+            <svg
+              class="catalog-empty__icon"
+              viewBox="0 0 48 48"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 14h8v6l3 4v16a2 2 0 0 1-2 2H19a2 2 0 0 1-2-2V24l3-4v-6Z" />
+              <path d="M20 14V9h8v5M28 10h5l4-3" />
+              <path d="M8 27h7M8 33h7M8 39h7" />
+            </svg>
+            <h2>Nada por aqui.</h2>
+            <p>Nenhum produto combina com os filtros escolhidos. Tente outra marca, categoria ou termo.</p>
+            <button type="button" class="btn btn--ghost" data-reset>Limpar filtros</button>
+          </div>
+
+          <noscript>
+            <p class="catalog-noscript">Ative o JavaScript para ver o catálogo.</p>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contato">
+      <div class="container">
+        <div class="footer__top">
+          <div>
+            <p class="footer__mark">SANITOP<span>.</span></p>
+            <p class="footer__tagline">
+              Ordem que se vê, frescor que se sente. Limpeza profissional para a casa e
+              para o trabalho, em Belo Horizonte.
+            </p>
+          </div>
+
+          <div class="footer__cols">
+            <div class="footer__col">
+              <h2>Loja</h2>
+              <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#marcas">A loja</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+                <li><a href="#topo">Voltar ao topo</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h2>Atendimento</h2>
+              <ul>
+                <li><a href="https://wa.me/5531999000108">WhatsApp · (31) 99900-0108</a></li>
+                <li><a href="tel:+553133330108">Telefone · (31) 3333-0108</a></li>
+                <li><a href="mailto:oi@sanitop.com.br">oi@sanitop.com.br</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h2>Visite</h2>
+              <address>
+                Rua das Águas Claras, 128<br />
+                Savassi · Belo Horizonte · MG
+              </address>
+              <p class="footer__hours">
+                Seg a sex, 8h às 18h<br />
+                Sábado, 8h às 12h
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__base">
+          <span>© 2026 SANITOP</span>
+          <span>Revenda Spartan &amp; Mekal</span>
+          <span>Feito com ordem em Belo Horizonte</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
